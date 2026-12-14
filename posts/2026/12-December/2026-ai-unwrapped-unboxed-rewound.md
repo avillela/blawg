@@ -73,7 +73,7 @@ This past year has certainly been an AI rollercoaster ride. If you're reading th
 
 So, as 2026 come to a close, I am still here cautiously embracing, learning, and questioning AI. I am cautiously entering 2027 with hope that we find a good balance in our industry.
 
-And now, I will leave you with a photo in memoriam of my recently departed rat, Barbie, who left us on December 8th. Barbie was one of those super affectionate rats from the start, who would always eagerly leave her cage to play with her humans. She will be dearly missed by us and by her companions, Penny, and Duckie.
+And now, I will leave you with a photo in memoriam of my recently departed rat, Barbie, who left us on December 8th. Barbie was one of those super affectionate rats from the start, who would always eagerly leave her cage to play with her humans. She will be dearly missed by us and by her companions, Penny and Duckie.
 
 ![A brown-and-white pet rat explores a wire cage, balancing on a wooden platform above a glass water container. Soft hanging fabric toys and ropes surround the platform.](/images/posts/2026-ai-unwrapped-unboxed-rewound/barbie-august-2026.jpg)
 
